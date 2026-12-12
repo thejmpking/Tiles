@@ -1,0 +1,6 @@
+{
+  "name": "TilePress",
+  "description": "Mobile-first poster and multi-page image tiler for effortless A4, A3, and custom grid printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
